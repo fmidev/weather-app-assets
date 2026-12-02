@@ -111,7 +111,6 @@ export const lightTheme = {
       5: RAIN_5_LIGHT,
       6: RAIN_6_LIGHT,
       7: RAIN_7_LIGHT,
-      8: RAIN_8_LIGHT,
     },
     accordionContentBackground: 'rgb(246,249,253)',
     modalBackground: WHITE,
